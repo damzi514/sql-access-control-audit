@@ -1,0 +1,4 @@
+staff_id,owner,resource,reason
+2,Ben,Payroll,Inactive owner
+3,Kim,SIEM,Outside team policy
+99,Unknown,Payroll,Missing staff record
